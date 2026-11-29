@@ -1,6 +1,14 @@
 # Changelog
 
-## [0.1.7](https://github.com/woodpecker-ci/plugin-extend-env/releases/tag/0.1.7) - 2026-11-22
+## [0.1.7](https://github.com/woodpecker-ci/plugin-extend-env/releases/tag/0.1.7) - 2026-11-29
+
+### ❤️ Thanks to all contributors! ❤️
+
+@kayaal34
+
+### 📚 Documentation
+
+- Document the variables written to .env [[#209](https://github.com/woodpecker-ci/plugin-extend-env/pull/209)]
 
 ### 📦️ Dependency
 
