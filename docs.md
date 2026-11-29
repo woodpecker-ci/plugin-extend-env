@@ -20,7 +20,7 @@ steps:
     image: docker.io/woodpeckerci/plugin-extend-env
 ```
 
-The plugin does nothing unless the pipeline is running for a tag. It then writes the following variables to `.env`:
+The plugin does nothing unless the pipeline is running for a tag or a release. It then writes the following variables to `.env`:
 
 | Variable                          | Description                                                      |
 | --------------------------------- | ---------------------------------------------------------------- |
