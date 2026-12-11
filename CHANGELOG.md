@@ -1,6 +1,6 @@
 # Changelog
 
-## [0.1.7](https://github.com/woodpecker-ci/plugin-extend-env/releases/tag/0.1.7) - 2026-12-05
+## [0.1.7](https://github.com/woodpecker-ci/plugin-extend-env/releases/tag/0.1.7) - 2026-12-11
 
 ### ❤️ Thanks to all contributors! ❤️
 
@@ -12,6 +12,7 @@
 
 ### 📦️ Dependency
 
+- Update go toolchain directive to v1.27.5 [[#211](https://github.com/woodpecker-ci/plugin-extend-env/pull/211)]
 - Update woodpeckerci/plugin-ready-release-go Docker tag to v4.1.5 [[#210](https://github.com/woodpecker-ci/plugin-extend-env/pull/210)]
 - Update pre-commit hook igorshubovych/markdownlint-cli to v0.50.1 [[#208](https://github.com/woodpecker-ci/plugin-extend-env/pull/208)]
 - Update woodpeckerci/plugin-ready-release-go Docker tag to v4.1.4 [[#207](https://github.com/woodpecker-ci/plugin-extend-env/pull/207)]
