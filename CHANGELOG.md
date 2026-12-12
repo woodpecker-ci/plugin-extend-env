@@ -12,6 +12,7 @@
 
 ### 📦️ Dependency
 
+- Update woodpeckerci/plugin-ready-release-go Docker tag to v4.2.0 [[#213](https://github.com/woodpecker-ci/plugin-extend-env/pull/213)]
 - Update pre-commit non-major [[#212](https://github.com/woodpecker-ci/plugin-extend-env/pull/212)]
 - Update go toolchain directive to v1.27.5 [[#211](https://github.com/woodpecker-ci/plugin-extend-env/pull/211)]
 - Update woodpeckerci/plugin-ready-release-go Docker tag to v4.1.5 [[#210](https://github.com/woodpecker-ci/plugin-extend-env/pull/210)]
