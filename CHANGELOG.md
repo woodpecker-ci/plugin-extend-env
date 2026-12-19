@@ -1,6 +1,6 @@
 # Changelog
 
-## [0.1.7](https://github.com/woodpecker-ci/plugin-extend-env/releases/tag/0.1.7) - 2026-12-12
+## [0.1.7](https://github.com/woodpecker-ci/plugin-extend-env/releases/tag/0.1.7) - 2026-12-19
 
 ### ❤️ Thanks to all contributors! ❤️
 
@@ -12,6 +12,7 @@
 
 ### 📦️ Dependency
 
+- Update pre-commit hook hadolint/hadolint to v2.17.0 [[#214](https://github.com/woodpecker-ci/plugin-extend-env/pull/214)]
 - Update woodpeckerci/plugin-ready-release-go Docker tag to v4.2.0 [[#213](https://github.com/woodpecker-ci/plugin-extend-env/pull/213)]
 - Update pre-commit non-major [[#212](https://github.com/woodpecker-ci/plugin-extend-env/pull/212)]
 - Update go toolchain directive to v1.27.5 [[#211](https://github.com/woodpecker-ci/plugin-extend-env/pull/211)]
